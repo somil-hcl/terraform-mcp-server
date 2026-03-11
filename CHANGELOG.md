@@ -1,3 +1,9 @@
+# 0.5.2
+
+IMPROVEMENTS
+
+Add support for configuring TFE token via credentials.json [333](https://github.com/hashicorp/terraform-mcp-server/pull/333)
+
 # 0.5.1
 
 HOTFIX
